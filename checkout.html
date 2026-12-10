@@ -1,0 +1,109 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pembayaran QRIS â€” TiketKu</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <i class="fa-solid fa-ticket-simple"></i>
+        Tiket<span>Ku</span>
+      </a>
+      <div class="nav-actions">
+        <a href="index.html" class="btn btn-ghost">
+          <i class="fa-solid fa-arrow-left"></i>
+          <span class="btn-login-text">Beranda</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== CHECKOUT ===== -->
+  <main class="checkout-wrap">
+    <div class="container" id="checkoutRoot">
+      <div class="page-head">
+        <h1>Pembayaran</h1>
+        <p>Selesaikan pembayaran untuk menerbitkan e-tiket Anda.</p>
+      </div>
+
+      <!-- Payment -->
+      <div class="checkout-grid" id="coPayment" style="display: none;">
+        <!-- Ringkasan pesanan -->
+        <section class="checkout-panel">
+          <h3><i class="fa-solid fa-receipt"></i> Ringkasan Pesanan</h3>
+
+          <div class="order-item">
+            <img id="coImage" src="images/borobudur.jpg" alt="Tiket" />
+            <div>
+              <h4 id="coTitle">Nama Tiket</h4>
+              <div class="oi-meta"><i class="fa-solid fa-tag"></i> <span id="coTier">Kategori</span></div>
+              <div class="oi-meta"><i class="fa-solid fa-calendar-day"></i> <span id="coDate">Tanggal</span></div>
+            </div>
+          </div>
+
+          <div class="sum-row"><span>Jumlah</span><strong id="coQty">1 tiket</strong></div>
+          <div class="sum-row"><span>Harga satuan</span><strong id="coUnit">Rp 0</strong></div>
+          <div class="sum-row"><span>Metode pembayaran</span><strong>QRIS</strong></div>
+          <div class="sum-row"><span>Pemesan</span><strong id="coBuyer">-</strong></div>
+
+          <div class="sum-total">
+            <span>Total Bayar</span>
+            <span class="total-price" id="coTotal">Rp 0</span>
+          </div>
+        </section>
+
+        <!-- QRIS -->
+        <section class="checkout-panel qris-panel">
+          <div class="qris-brand"><i class="fa-solid fa-qrcode"></i> QRIS</div>
+          <div class="qris-sub">Scan untuk membayar</div>
+
+          <div class="qris-box">
+            <img id="qrisImg" src="https://api.qrserver.com/v1/create-qr-code/?size=240x240&data=QRIS-CONTOH" alt="QRIS Contoh" />
+          </div>
+
+          <p class="qris-note">
+            Pindai kode QR di atas dengan aplikasi e-wallet atau m-banking Anda.
+            <span class="warn">* Ini hanya QRIS contoh / simulasi, bukan transaksi nyata.</span>
+          </p>
+
+          <button class="btn btn-primary btn-block btn-lg" id="payBtn">
+            <i class="fa-solid fa-circle-check"></i> Saya Sudah Bayar
+          </button>
+        </section>
+      </div>
+
+      <!-- Kosong -->
+      <div class="state-box" id="coEmpty" style="display: none;">
+        <i class="fa-solid fa-cart-shopping big"></i>
+        <h2>Belum ada pesanan</h2>
+        <p>Silakan pilih tiket terlebih dahulu untuk melanjutkan pembayaran.</p>
+        <div class="state-actions" style="margin-top: 22px;">
+          <a href="index.html" class="btn btn-primary"><i class="fa-solid fa-ticket"></i> Lihat Tiket</a>
+        </div>
+      </div>
+
+      <!-- Sukses -->
+      <div class="state-box success" id="coSuccess" style="display: none;">
+        <i class="fa-solid fa-circle-check big"></i>
+        <h2>Pembayaran Berhasil!</h2>
+        <p id="coSuccessTicket">Tiket Anda telah diterbitkan.</p>
+        <div class="trx-line">Nomor Transaksi: <code id="coTrxId">TRX-000000</code></div>
+        <p>Total dibayar: <strong id="coSuccessTotal">Rp 0</strong></p>
+        <div class="state-actions" style="margin-top: 24px;">
+          <a href="index.html" class="btn btn-primary"><i class="fa-solid fa-house"></i> Kembali ke Beranda</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div class="toast" id="toast"><i class="fa-solid fa-circle-check"></i><span id="toastMsg">Berhasil</span></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

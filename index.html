@@ -1,0 +1,289 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TiketKu â€” Pesan Tiket Perjalanan & Hiburan</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <i class="fa-solid fa-ticket-simple"></i>
+        Tiket<span>Ku</span>
+      </a>
+
+      <div class="nav-actions">
+        <a href="login.html" class="btn btn-outline">
+          <i class="fa-solid fa-right-to-bracket"></i>
+          <span class="btn-login-text">Masuk</span>
+        </a>
+        <a href="login.html" class="btn btn-primary">Daftar</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== CAROUSEL ===== -->
+  <section class="container">
+    <div class="carousel" id="carousel">
+      <div class="carousel-track" id="carouselTrack">
+        <!-- Slide 1 -->
+        <div class="slide">
+          <img src="images/borobudur.jpg" alt="Candi Borobudur" />
+          <div class="slide-content">
+            <span class="slide-tag">Promo Spesial</span>
+            <h1>Jelajahi Keajaiban Nusantara</h1>
+            <p>Dapatkan diskon hingga 30% untuk tiket wisata candi dan destinasi favorit di seluruh Indonesia.</p>
+            <a href="detail.html?id=borobudur" class="btn btn-accent btn-lg">
+              Pesan Sekarang <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+        <!-- Slide 2 -->
+        <div class="slide">
+          <img src="images/concert.jpg" alt="Konser Musik" />
+          <div class="slide-content">
+            <span class="slide-tag">Konser Musik</span>
+            <h1>Rasakan Euforia Konser Langsung</h1>
+            <p>Amankan tiket konser artis favoritmu sebelum kehabisan. Presale eksklusif hanya di TiketKu.</p>
+            <a href="detail.html?id=konser" class="btn btn-accent btn-lg">
+              Beli Tiket <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+        <!-- Slide 3 -->
+        <div class="slide">
+          <img src="images/train.jpg" alt="Perjalanan Kereta" />
+          <div class="slide-content">
+            <span class="slide-tag">Perjalanan</span>
+            <h1>Perjalanan Nyaman, Harga Bersahabat</h1>
+            <p>Pesan tiket kereta, pesawat, dan bus antarkota dengan mudah dan cepat dalam satu platform.</p>
+            <a href="detail.html?id=kereta" class="btn btn-accent btn-lg">
+              Cari Tiket <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <button class="carousel-btn prev" id="prevBtn" aria-label="Sebelumnya">
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+      <button class="carousel-btn next" id="nextBtn" aria-label="Berikutnya">
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+
+      <div class="carousel-dots" id="carouselDots"></div>
+    </div>
+  </section>
+
+  <!-- ===== ICON MENU ===== -->
+  <section class="section container" id="kategori">
+    <div class="section-head">
+      <h2>Pilih Kategori Tiket</h2>
+      <p>Semua kebutuhan perjalanan dan hiburan dalam satu tempat</p>
+    </div>
+
+    <div class="icon-menu">
+      <a href="detail.html?id=kereta" class="icon-item">
+        <div class="icon-circle"><i class="fa-solid fa-train-subway"></i></div>
+        <span>Kereta Api</span>
+      </a>
+      <a href="detail.html?id=bali" class="icon-item">
+        <div class="icon-circle"><i class="fa-solid fa-plane"></i></div>
+        <span>Pesawat</span>
+      </a>
+      <a href="detail.html?id=bus" class="icon-item">
+        <div class="icon-circle"><i class="fa-solid fa-bus"></i></div>
+        <span>Bus & Travel</span>
+      </a>
+      <a href="detail.html?id=hotel" class="icon-item">
+        <div class="icon-circle"><i class="fa-solid fa-hotel"></i></div>
+        <span>Hotel</span>
+      </a>
+      <a href="detail.html?id=konser" class="icon-item">
+        <div class="icon-circle"><i class="fa-solid fa-music"></i></div>
+        <span>Konser</span>
+      </a>
+      <a href="detail.html?id=bioskop" class="icon-item">
+        <div class="icon-circle"><i class="fa-solid fa-film"></i></div>
+        <span>Bioskop</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== PROMO / TICKET CARDS ===== -->
+  <section class="section container" id="promo" style="background: var(--light); border-radius: 24px;">
+    <div class="section-head">
+      <h2 id="destinasi">Tiket Populer</h2>
+      <p>Destinasi dan acara paling diminati minggu ini</p>
+    </div>
+
+    <div class="ticket-grid">
+      <article class="ticket-card">
+        <div class="thumb">
+          <span class="badge">-30%</span>
+          <img src="images/borobudur.jpg" alt="Borobudur" />
+        </div>
+        <div class="ticket-body">
+          <div class="meta"><i class="fa-solid fa-location-dot"></i> Magelang, Jawa Tengah</div>
+          <h3>Wisata Candi Borobudur</h3>
+          <p class="desc">Tiket masuk kawasan candi + pemandu wisata berpengalaman.</p>
+          <div class="ticket-foot">
+            <div class="price">Rp 75.000 <small>per orang</small></div>
+            <a href="detail.html?id=borobudur" class="btn btn-primary btn-sm">Detail</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="ticket-card">
+        <div class="thumb">
+          <span class="badge blue">Hot</span>
+          <img src="images/bromo.jpg" alt="Bromo" />
+        </div>
+        <div class="ticket-body">
+          <div class="meta"><i class="fa-solid fa-location-dot"></i> Probolinggo, Jawa Timur</div>
+          <h3>Open Trip Gunung Bromo</h3>
+          <p class="desc">Paket sunrise tour 1 hari termasuk jeep dan guide lokal.</p>
+          <div class="ticket-foot">
+            <div class="price">Rp 350.000 <small>per orang</small></div>
+            <a href="detail.html?id=bromo" class="btn btn-primary btn-sm">Detail</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="ticket-card">
+        <div class="thumb">
+          <span class="badge">Presale</span>
+          <img src="images/concert.jpg" alt="Konser" />
+        </div>
+        <div class="ticket-body">
+          <div class="meta"><i class="fa-solid fa-music"></i> Jakarta</div>
+          <h3>Konser Musik Nusantara</h3>
+          <p class="desc">Festival musik tahunan dengan 20+ musisi ternama Indonesia.</p>
+          <div class="ticket-foot">
+            <div class="price">Rp 500.000 <small>per tiket</small></div>
+            <a href="detail.html?id=konser" class="btn btn-primary btn-sm">Detail</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="ticket-card">
+        <div class="thumb">
+          <span class="badge blue">Favorit</span>
+          <img src="images/airplane.jpg" alt="Bali" />
+        </div>
+        <div class="ticket-body">
+          <div class="meta"><i class="fa-solid fa-plane"></i> Denpasar, Bali</div>
+          <h3>Tiket Pesawat ke Bali</h3>
+          <p class="desc">Penerbangan langsung pulang-pergi dengan bagasi 20kg.</p>
+          <div class="ticket-foot">
+            <div class="price">Rp 1.250.000 <small>per tiket</small></div>
+            <a href="detail.html?id=bali" class="btn btn-primary btn-sm">Detail</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="ticket-card">
+        <div class="thumb">
+          <span class="badge">-15%</span>
+          <img src="images/train.jpg" alt="Kereta" />
+        </div>
+        <div class="ticket-body">
+          <div class="meta"><i class="fa-solid fa-train-subway"></i> Jakarta â€” Yogyakarta</div>
+          <h3>Tiket Kereta Eksekutif</h3>
+          <p class="desc">Perjalanan nyaman dengan kursi reclining dan WiFi gratis.</p>
+          <div class="ticket-foot">
+            <div class="price">Rp 420.000 <small>per tiket</small></div>
+            <a href="detail.html?id=kereta" class="btn btn-primary btn-sm">Detail</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="ticket-card">
+        <div class="thumb">
+          <span class="badge blue">Hot</span>
+          <img src="images/hotel.jpg" alt="Hotel" />
+        </div>
+        <div class="ticket-body">
+          <div class="meta"><i class="fa-solid fa-hotel"></i> Ubud, Bali</div>
+          <h3>Menginap Resort Mewah</h3>
+          <p class="desc">Kamar deluxe dengan kolam renang pribadi dan sarapan.</p>
+          <div class="ticket-foot">
+            <div class="price">Rp 900.000 <small>per malam</small></div>
+            <a href="detail.html?id=hotel" class="btn btn-primary btn-sm">Detail</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== STATS ===== -->
+  <section class="section container" id="bantuan">
+    <div class="section-head">
+      <h2>Dipercaya Jutaan Pengguna</h2>
+      <p>Kami hadir memberikan pengalaman pemesanan tiket terbaik</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="num">2 Juta+</div><div class="label">Tiket Terjual</div></div>
+      <div class="stat"><div class="num">500+</div><div class="label">Mitra Resmi</div></div>
+      <div class="stat"><div class="num">4.9/5</div><div class="label">Rating Pengguna</div></div>
+      <div class="stat"><div class="num">24/7</div><div class="label">Dukungan Pelanggan</div></div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand"><i class="fa-solid fa-ticket-simple"></i> Tiket<span style="color:#60a5fa">Ku</span></a>
+          <p>Platform pemesanan tiket perjalanan dan hiburan terpercaya di Indonesia. Pesan mudah, harga terbaik.</p>
+          <div class="socials">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4>Layanan</h4>
+          <ul>
+            <li><a href="detail.html?id=kereta">Tiket Kereta</a></li>
+            <li><a href="detail.html?id=bali">Tiket Pesawat</a></li>
+            <li><a href="detail.html?id=hotel">Hotel</a></li>
+            <li><a href="detail.html?id=konser">Konser</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Perusahaan</h4>
+          <ul>
+            <li><a href="#">Tentang Kami</a></li>
+            <li><a href="#">Karier</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#bantuan">Kontak</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Akun</h4>
+          <ul>
+            <li><a href="login.html">Masuk</a></li>
+            <li><a href="login.html">Daftar</a></li>
+            <li><a href="#bantuan">Pusat Bantuan</a></li>
+            <li><a href="#">Syarat & Ketentuan</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 TiketKu. Semua hak dilindungi. Dibuat untuk tugas web pemesanan tiket.
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"><i class="fa-solid fa-circle-check"></i><span id="toastMsg">Berhasil</span></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

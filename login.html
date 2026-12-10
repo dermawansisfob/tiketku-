@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Masuk / Daftar — TiketKu</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <i class="fa-solid fa-ticket-simple"></i>
+        Tiket<span>Ku</span>
+      </a>
+      <div class="nav-actions">
+        <a href="index.html" class="btn btn-ghost">
+          <i class="fa-solid fa-arrow-left"></i>
+          <span class="btn-login-text">Kembali</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== AUTH ===== -->
+  <div class="auth-page">
+    <!-- Visual -->
+    <div class="auth-visual">
+      <h2>Pesan Tiket Lebih Cepat &amp; Mudah</h2>
+      <p>Masuk ke akun TiketKu untuk menyimpan riwayat pesanan, mendapatkan promo eksklusif, dan proses checkout yang lebih praktis.</p>
+      <div class="perks">
+        <div><i class="fa-solid fa-bolt"></i> Checkout dalam hitungan detik</div>
+        <div><i class="fa-solid fa-gift"></i> Promo &amp; cashback eksklusif member</div>
+        <div><i class="fa-solid fa-shield-halved"></i> Transaksi aman &amp; terpercaya</div>
+        <div><i class="fa-solid fa-headset"></i> Dukungan pelanggan 24/7</div>
+      </div>
+    </div>
+
+    <!-- Form -->
+    <div class="auth-form-wrap">
+      <div class="auth-card">
+        <a href="index.html" class="brand">
+          <i class="fa-solid fa-ticket-simple"></i> Tiket<span style="color:var(--primary)">Ku</span>
+        </a>
+        <h1 id="authTitle">Selamat Datang Kembali</h1>
+        <p class="subtitle" id="authSubtitle">Masuk untuk melanjutkan pemesanan tiketmu</p>
+
+        <div class="cred-hint">
+          <strong><i class="fa-solid fa-key"></i> Akun Demo</strong>
+          User: <code>user@tiketku.com</code> / <code>user123</code><br />
+          Admin: <code>admin@tiketku.com</code> / <code>admin123</code>
+        </div>
+
+        <form id="loginForm">
+          <div class="field" id="nameField" style="display:none;">
+            <label for="name">Nama Lengkap</label>
+            <div class="input-icon">
+              <i class="fa-solid fa-user"></i>
+              <input type="text" id="name" placeholder="Masukkan nama lengkap" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <div class="input-icon">
+              <i class="fa-solid fa-envelope"></i>
+              <input type="email" id="email" placeholder="nama@email.com" required />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="password">Password</label>
+            <div class="input-icon">
+              <i class="fa-solid fa-lock"></i>
+              <input type="password" id="password" placeholder="Masukkan password" required />
+            </div>
+          </div>
+
+          <div class="auth-options">
+            <label><input type="checkbox" /> Ingat saya</label>
+            <a href="#">Lupa password?</a>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block btn-lg" id="submitBtn">
+            <i class="fa-solid fa-right-to-bracket"></i> Masuk
+          </button>
+        </form>
+
+        <div class="divider">atau masuk dengan</div>
+
+        <div class="social-login">
+          <a href="index.html"><i class="fa-brands fa-google"></i> Google</a>
+          <a href="index.html"><i class="fa-brands fa-facebook-f"></i> Facebook</a>
+        </div>
+
+        <p class="auth-foot">
+          <span id="switchText">Belum punya akun?</span>
+          <a href="#" id="switchMode">Daftar sekarang</a>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"><i class="fa-solid fa-circle-check"></i><span id="toastMsg">Berhasil</span></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

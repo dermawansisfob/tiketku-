@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard Admin — TiketKu</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <i class="fa-solid fa-ticket-simple"></i>
+        Tiket<span>Ku</span>
+      </a>
+      <div class="nav-actions">
+        <a href="index.html" class="btn btn-ghost">
+          <i class="fa-solid fa-globe"></i>
+          <span class="btn-login-text">Lihat Situs</span>
+        </a>
+        <button class="btn btn-primary" id="adminLogout">
+          <i class="fa-solid fa-right-from-bracket"></i> Keluar
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== ADMIN ===== -->
+  <main class="admin-wrap">
+    <div class="container" id="adminRoot">
+      <div class="admin-head">
+        <div>
+          <h1>Dashboard Admin</h1>
+          <p>Pantau tiket yang dibeli pengguna • Masuk sebagai <strong id="adminUser">Administrator</strong></p>
+        </div>
+      </div>
+
+      <!-- Statistik -->
+      <div class="admin-stats">
+        <div class="stat-card">
+          <div class="sc-icon"><i class="fa-solid fa-receipt"></i></div>
+          <div>
+            <div class="sc-num" id="statTrx">0</div>
+            <div class="sc-label">Total Transaksi</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="sc-icon"><i class="fa-solid fa-sack-dollar"></i></div>
+          <div>
+            <div class="sc-num" id="statRevenue">Rp 0</div>
+            <div class="sc-label">Total Pendapatan</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="sc-icon"><i class="fa-solid fa-ticket"></i></div>
+          <div>
+            <div class="sc-num" id="statTickets">0</div>
+            <div class="sc-label">Tiket Terjual</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="sc-icon"><i class="fa-solid fa-users"></i></div>
+          <div>
+            <div class="sc-num" id="statBuyers">0</div>
+            <div class="sc-label">Pembeli Unik</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tabel transaksi -->
+      <div class="admin-table-wrap">
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th>No</th>
+              <th>ID Transaksi</th>
+              <th>Pembeli</th>
+              <th>Tiket</th>
+              <th>Tanggal Pakai</th>
+              <th class="ta-center">Qty</th>
+              <th class="ta-right">Total</th>
+              <th>Metode</th>
+              <th>Status</th>
+              <th>Waktu Transaksi</th>
+            </tr>
+          </thead>
+          <tbody id="adminTableBody">
+            <tr id="adminEmpty" style="display: none;">
+              <td colspan="10" class="admin-empty-cell">
+                <i class="fa-solid fa-inbox"></i> Belum ada transaksi pembelian.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <div class="toast" id="toast"><i class="fa-solid fa-circle-check"></i><span id="toastMsg">Berhasil</span></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
